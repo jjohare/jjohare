@@ -3,7 +3,8 @@
 I build infrastructure for people and AI agents to work together: agent meshes with governance built in, semantics that agents can reason over, and data that stays with its owner. I founded [DreamLab AI](https://www.dreamlab-ai.com) in the Lake District after 25 years of mixed reality telecollaboration research at the University of Salford.
 
 - Co-chair of the W3C [Semantic Agent Communication Community Group](https://www.w3.org/community/s-agent-comm/)
-- Founding member of the [Agentic Alliance](https://agenticalliance.com/) and Cumbria chapter ambassador for Agentics Foundation
+- Founding member of the [Agentic Alliance](https://agenticalliance.com/)
+- Cumbria chapter lead for the [Agentics Foundation](https://agentics.org/)
 - Member of BSI committee IST/31, Immersive Technologies
 - Technical Director of the Octave mixed reality lab at Salford, 2007 to 2022; PhD (2019) on multi-view situated telepresence
 
