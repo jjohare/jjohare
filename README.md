@@ -1,6 +1,6 @@
-<a href="https://www.dreamlab-ai.com"><img src="assets/hero.svg" width="100%" alt="Dr John O'Hare. Agents, ontologies, sovereign data, XR. Founder, DreamLab AI, Lake District, UK."></a>
+<a href="https://www.dreamlab-ai.com"><img src="assets/hero.svg" width="100%" alt="Dr John O'Hare. Agents, ontologies, sovereign data, XR. Founder, dreamlab AI, Lake District, UK."></a>
 
-I build infrastructure for people and AI agents to work together: agent meshes with governance built in, semantics that agents can reason over, and data that stays with its owner. I founded [DreamLab AI](https://www.dreamlab-ai.com) in the Lake District after 25 years of mixed reality telecollaboration research at the University of Salford.
+I build infrastructure for people and AI agents to work together: agent meshes with governance built in, semantics that agents can reason over, and data that stays with its owner. I founded [dreamlab AI](https://www.dreamlab-ai.com) in the Lake District after 25 years of mixed reality telecollaboration research at the University of Salford.
 
 - Co-chair of the W3C [Semantic Agent Communication Community Group](https://www.w3.org/community/s-agent-comm/)
 - Founding member of the [Agentic Alliance](https://agenticalliance.com/)
